@@ -1,0 +1,172 @@
+/* Ajouts pour le site Symfony (au-dessus de la maquette omniviora.css). */
+.flashes{position:relative;z-index:30}
+.flash{margin:14px 0 0;padding:12px 16px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:var(--ink-2)}
+.flash-warning{border-color:rgba(253,186,8,.55);background:rgba(253,186,8,.12)}
+.flash-danger{border-color:rgba(255,99,99,.55);background:rgba(255,99,99,.12)}
+.flash-success{border-color:rgba(94,224,160,.5);background:rgba(94,224,160,.12)}
+.thumb.has-img img{left:0;width:100%;height:100%;object-fit:cover;-webkit-mask-image:none;mask-image:none;opacity:.55}
+.thumb.has-img::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(4,10,29,.9),rgba(4,10,29,.1) 70%)}
+.thumb.has-img .t-big,.thumb.has-img .t-sub,.thumb.has-img .badge{z-index:1}
+.curriculum .lessons-s{list-style:none;margin:0;padding:4px 0 10px;background:var(--ink)}
+.curriculum .lessons-s li{display:flex;align-items:center;gap:12px;padding:9px 18px 9px 38px;font-size:.92rem;color:var(--soft)}
+.curriculum .lessons-s li .li-ic{flex:none;width:16px;text-align:center;color:var(--muted);font-size:.8rem}
+.curriculum .lessons-s li a{color:var(--teal);font-weight:600}
+.curriculum .lessons-s li .tag{margin-left:auto;font:600 .7rem var(--f-mono);letter-spacing:0;color:var(--teal)}
+.vplayer{position:relative;aspect-ratio:16/9;background:#000}
+.vplayer iframe,.vplayer video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.ap-head{padding:14px 56px 10px 18px}
+.ap-head small{display:block;color:var(--muted);font-size:.8rem}
+.ap-fin{position:absolute;inset:0;z-index:2;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;background:rgba(4,10,29,.92);color:#fff}
+.ap-fin h3{font-size:1.4rem}
+.ap-fin p{margin:0;color:#cdd8f2}
+.screen iframe,.screen video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.lesson-nav a.btn[aria-disabled="true"]{opacity:.4;pointer-events:none}
+.lessons li a{display:flex;gap:12px;align-items:flex-start;color:inherit;text-decoration:none;flex:1}
+.my-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.pager{display:flex;justify-content:center;gap:8px;margin-top:28px;flex-wrap:wrap}
+.pager a,.pager span{padding:.45rem .85rem;border:1px solid var(--line);border-radius:10px;text-decoration:none}
+.pager .current{background:var(--gold);color:#0b1633;border-color:var(--gold);font-weight:600}
+.prose-html :where(p,ul,ol){margin:0 0 12px}
+.form .err{color:#ff8a8a;font-size:.85rem;font-weight:500}
+/* Deux thèmes au choix */
+html[data-theme="clair"] .only-sombre{display:none!important}
+html:not([data-theme="clair"]) .only-clair{display:none!important}
+.theme-toggle{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;width:42px;height:42px;border-radius:999px;border:2px solid var(--line);background:none;color:var(--fg);cursor:pointer;font:600 1rem var(--f-body)}
+.theme-toggle:hover{border-color:var(--teal)}
+.theme-toggle .tt-ic::before{content:"☀";font-size:1.15rem;line-height:1}
+html[data-theme="clair"] .theme-toggle .tt-ic::before{content:"☾"}
+.theme-toggle.drawer-theme{width:100%;height:auto;justify-content:flex-start;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0;font-weight:600;font-size:1.05rem}
+.theme-toggle.drawer-theme .tt-txt::before{content:"Version claire"}
+html[data-theme="clair"] .theme-toggle.drawer-theme .tt-txt::before{content:"Version bleu nuit"}
+.nav .theme-toggle{margin-left:4px}
+
+/* Formulaires inscription / contact / mot de passe */
+.login-wide{max-width:620px}
+.form .check{display:flex;gap:10px;align-items:center;font-weight:500}
+.form .check input{width:auto;margin:0}
+.form .ferr{color:#ff8a8a;font-size:.85rem;font-weight:500}
+.form .ferr:empty{display:none}
+.form .ferr ul{margin:0;padding:0;list-style:none}
+.cinfo div p{margin:0}
+.cinfo a{color:var(--teal);font-weight:600;text-decoration:none}
+.cinfo .ci{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--ink-3,rgba(33,212,196,.12));color:var(--teal);font-family:var(--f-display);font-weight:600;font-size:.85rem}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+html[data-theme="clair"] .form .ferr{color:#c62828}
+.success-box{text-align:center;justify-items:center}
+.success-box .ok-ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:rgba(94,224,160,.15);color:var(--ok);font-size:2rem;font-weight:600}
+.success-box h1{font-size:2rem;font-weight:600}
+.success-box .lead{text-align:center;margin:0 auto}
+.buy-recap{display:flex;gap:14px;align-items:center;text-align:left;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--ink);width:100%}
+.buy-recap img{width:96px;height:60px;object-fit:cover;border-radius:8px}
+.buy-recap small{display:block;color:var(--muted);font-size:.8rem;letter-spacing:0}
+.buy-recap strong{font-family:var(--f-display)}
+
+/* Lecteur façon LinkedIn Learning : liste des leçons à gauche, vidéo sur toute la largeur restante, fond noir, coins droits */
+@media (min-width:961px){
+  .player{grid-template-columns:360px minmax(0,1fr)}
+  .p-side{order:-1;border-left:0;border-right:1px solid var(--line)}
+  .p-main{padding:0}
+  .p-main > .screen{width:100%;aspect-ratio:auto;height:min(calc((100vw - 360px) * 9 / 16),56vh);min-height:300px;margin:0;border-radius:0;background:#000}
+  .p-main > .lesson-nav{margin:0;border:0;border-bottom:1px solid var(--line);border-radius:0;padding-inline:clamp(16px,2.5vw,40px)}
+  .p-main > .p-body{max-width:1000px;padding-inline:clamp(16px,2.5vw,40px)}
+}
+.screen video{object-fit:contain}
+
+/* Bouton Mon espace avec photo, carte profil */
+.avatar{width:30px;height:30px;border-radius:50%;object-fit:cover;display:inline-grid;place-items:center;background:var(--teal);color:#040a1d;font-family:var(--f-display);font-weight:600;font-size:.9rem;flex:none}
+.user-btn{padding-block:.45rem;padding-left:.5rem}
+.profil-card{display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:20px;background:var(--ink-2)}
+.pc-avatar .avatar{width:84px;height:84px;font-size:2.2rem}
+.pc-info{flex:1;min-width:220px}
+.pc-info h1{font-size:clamp(1.6rem,3.4vw,2.3rem)}
+.pc-info dl{display:flex;flex-wrap:wrap;gap:6px 22px;margin:10px 0 0}
+.pc-info dt{font-size:.75rem;letter-spacing:0;color:var(--muted)}
+.pc-info dd{margin:0;font-weight:600;word-break:break-word}
+.pc-actions{display:flex;flex-wrap:wrap;gap:10px}
+.pc-actions .btn{padding:.6rem 1.1rem;font-size:.9rem}
+.mf-title{font-size:1.5rem;margin-top:18px}
+.flogo img,.tlogo img{height:40px;width:auto}
+.tlogo img{height:36px}
+.mc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;padding-bottom:72px;align-items:start}
+.mc-h{font-size:1.25rem}
+.mc-note{margin:0;color:var(--muted);font-size:.9rem}
+.mc-links{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.mc-links .btn{padding:.55rem 1.1rem;font-size:.9rem}
+
+/* Changement de thème : fondu doux */
+::view-transition-old(root),::view-transition-new(root){animation-duration:.5s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
+html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:background-color .45s ease,color .45s ease,border-color .45s ease,fill .45s ease,stroke .45s ease !important}
+@media (prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}
+
+/* Téléphone : menu fixe en bas, comme dans une application */
+.tabbar{display:none}
+@media (max-width:860px){
+  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;height:calc(60px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);background:var(--ink-2);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.35)}
+  .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;color:var(--muted);font-size:.72rem;font-weight:600}
+  .tabbar a svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .tabbar a[aria-current="page"]{color:var(--teal)}
+  .tabbar a .avatar{width:24px;height:24px;font-size:.7rem}
+  body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
+  .obar{bottom:calc(60px + env(safe-area-inset-bottom,0px));padding-bottom:0;box-shadow:0 -6px 18px -10px rgba(0,0,0,.5)}
+  .obar .wrap{gap:10px;padding-block:8px}
+  .obar .btn{flex:none;padding:.55rem 1rem;font-size:.9rem}
+  .obar .o-price b{font-size:1.15rem}
+}
+
+/* Lecteur, détails façon LinkedIn Learning */
+.p-body .tabs{justify-content:center;gap:clamp(8px,3vw,40px)}
+.p-body .tab{padding:12px 18px}
+.p-body .tab[aria-selected="true"]{border-bottom-color:var(--fg)}
+.note-box{width:100%;margin-top:10px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--fg);font:400 .95rem var(--f-body);resize:vertical}
+.note-ok{color:var(--muted);font-size:.8rem}
+.c-info{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;margin-top:12px;padding-top:22px;border-top:1px solid var(--line)}
+.c-info h3{font-size:.85rem;font-weight:600;color:var(--muted);margin:0 0 12px}
+.ci-trainer{display:flex;align-items:center;gap:12px}
+.ci-trainer small{display:block;color:var(--muted);font-size:.82rem}
+.ci-av{flex:none;width:56px;height:56px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.ci-av img{width:40px;height:40px}
+.ci-meta{color:var(--soft);margin:0 0 6px}
+.p-side .sh h2{display:flex;align-items:center}
+@media (max-width:700px){.c-info{grid-template-columns:1fr}}
+
+/* Sommaire en plein écran sur téléphone */
+.m-sum,.sum-close{display:none}
+@media (max-width:960px){
+  .m-sum{display:flex;flex-direction:column;gap:2px;order:0;padding:10px 16px 12px;background:var(--ink-2);border-bottom:1px solid var(--line)}
+  .m-sum-btn{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:var(--fg);font:600 1rem var(--f-body);padding:6px 0 8px;cursor:pointer}
+  .m-sum strong{font-size:.95rem;line-height:1.3}
+  .m-sum span{color:var(--soft);font-size:.88rem}
+  .p-side{display:none}
+  body.sum-open{overflow:hidden}
+  body.sum-open .p-side{display:flex;position:fixed;inset:0;z-index:90;height:100%;border:0;order:0}
+  body.sum-open .mods{overflow-y:auto}
+  .sum-close{display:grid;place-items:center;margin-left:auto;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--fg);font-size:1rem;cursor:pointer}
+  .p-body > .crumb,.p-body > h1{display:none}
+}
+@media (max-width:700px){
+  .p-top .wrap{gap:10px}
+  .p-top a.btn{display:none}
+}
+
+/* Moyens de paiement (barre du prix + carte d'achat) */
+.o-pay{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.o-pay .pm{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 6px;border-radius:999px;background:var(--c,#3b4a6b);color:var(--t,#fff);font:600 .62rem/1 var(--f-display);letter-spacing:.02em;white-space:nowrap}
+.o-pay .pm-card{background:#fff;color:#1a1f71;border:1px solid var(--line);font-size:.6rem}
+.pay-row{margin-top:12px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.pay-row small{color:var(--muted);font-size:.78rem}
+.o-pay-card{justify-content:center}
+@media (max-width:980px){.obar .o-pay{display:none}}
+@media (max-width:980px){.obar .o-price::after{content:"Mobile Money · Carte";font-size:.7rem;color:var(--muted);font-weight:600;margin-top:2px}}
+
+/* Bouton WhatsApp flottant */
+.wa-float{position:fixed;right:20px;bottom:24px;z-index:70;display:flex;align-items:center;gap:8px;height:54px;padding:0 18px 0 14px;border-radius:999px;background:#25d366;color:#fff;font:600 15px/1 var(--f-body,Inter,sans-serif);text-decoration:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:transform .2s ease,box-shadow .2s ease}
+.wa-float:hover{transform:translateY(-2px);box-shadow:0 14px 28px -8px rgba(0,0,0,.5)}
+.wa-float:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wa-float svg{width:28px;height:28px;flex:none}
+body:has(.obar) .wa-float{bottom:96px}
+@media (max-width:900px){
+  .wa-float{width:52px;height:52px;padding:0;justify-content:center;right:14px;bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+  .wa-float span{display:none}
+  body:has(.obar) .wa-float{bottom:calc(148px + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){.wa-float{transition:none}}
