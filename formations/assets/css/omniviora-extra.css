@@ -156,17 +156,24 @@ html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:
 .pay-row small{color:var(--muted);font-size:.78rem}
 .o-pay-card{justify-content:center}
 @media (max-width:980px){.obar .o-pay{display:none}}
-@media (max-width:980px){.obar .o-price::after{content:"Mobile Money · Carte";font-size:.7rem;color:var(--muted);font-weight:600;margin-top:2px}}
 
 /* Bouton WhatsApp flottant */
 .wa-float{position:fixed;right:20px;bottom:24px;z-index:70;display:flex;align-items:center;gap:8px;height:54px;padding:0 18px 0 14px;border-radius:999px;background:#25d366;color:#fff;font:600 15px/1 var(--f-body,Inter,sans-serif);text-decoration:none;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:transform .2s ease,box-shadow .2s ease}
 .wa-float:hover{transform:translateY(-2px);box-shadow:0 14px 28px -8px rgba(0,0,0,.5)}
 .wa-float:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .wa-float svg{width:28px;height:28px;flex:none}
-body:has(.obar) .wa-float{bottom:96px}
+body:has(.obar) .wa-float{bottom:80px}
 @media (max-width:900px){
   .wa-float{width:52px;height:52px;padding:0;justify-content:center;right:14px;bottom:calc(72px + env(safe-area-inset-bottom,0px))}
   .wa-float span{display:none}
-  body:has(.obar) .wa-float{bottom:calc(148px + env(safe-area-inset-bottom,0px))}
+  body:has(.obar) .wa-float{bottom:calc(132px + env(safe-area-inset-bottom,0px))}
 }
 @media (prefers-reduced-motion:reduce){.wa-float{transition:none}}
+
+/* Boutons d'achat et barre du bas plus fins (Espoir 2026-12-21) */
+.buy-body .btn{padding:.62rem 1.2rem;font-size:.95rem}
+.obar .wrap{padding-block:7px}
+.obar .o-title strong{font-size:.92rem}
+.obar .o-price b{font-size:1.12rem}
+.obar .o-price s{font-size:.75rem}
+.obar .btn{padding:.5rem 1.15rem;font-size:.9rem}
