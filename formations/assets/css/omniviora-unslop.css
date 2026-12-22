@@ -1,0 +1,84 @@
+/* Retouche « unslop » d'OmniViora, version 2 (décembre 2026).
+   Le design d'origine (bleu nuit et clair, dégradés compris) est conservé. Cette feuille, chargée après les deux thèmes,
+   n'ajoute que : la typo (poids et casse sont déjà réglés dans les thèmes), les icônes au trait, le mini tableau de bord
+   du hero et deux retouches discrètes (lueur des boutons, survol sans saut).
+   D'après la méthode unslop de Damir Sokolovsky (@heydamir, github.com/heydamir/unslop), licence CC BY 4.0. */
+
+/* ---------- Typo : libellés en casse normale, lisibles ---------- */
+h1,h2,h3,h4{font-weight:600}
+.eyebrow{font-size:.875rem;letter-spacing:0}
+.catname,.badge,.dom.flag .pill,.p-body .crumb,.screen .s-mod{font-size:.75rem;letter-spacing:0}
+.fgrid h4{font-size:.875rem;letter-spacing:0}
+.thumb .t-sub{font-size:.8125rem}
+.video .vt small{font-size:.75rem}
+.kpi-card .val,.proof strong,.cfoot b,.priceline b,.obar .o-price b{font-variant-numeric:tabular-nums}
+
+/* ---------- Icônes au trait (à la place des émojis), couleurs d'origine ---------- */
+.i-svg{display:block;flex:none}
+.incl li{align-items:center}
+.incl li span{display:grid;place-items:center;width:20px}
+.curriculum .lessons-s li .li-ic{display:grid;place-items:center;width:16px}
+.rating .stars{display:inline-grid;color:var(--gold)}
+.rating .stars .i-svg{fill:currentColor}
+
+/* ---------- Mini tableau de bord du hero (couleurs d'origine : turquoise et or) ---------- */
+.kpi-card{width:min(320px,90%);padding:20px}
+.kpi-card .k-head{display:flex;justify-content:space-between;gap:8px;font:500 .75rem var(--f-body);color:var(--muted)}
+.kpi-card .k-tag{font-family:var(--f-mono);font-size:.6875rem}
+.kpi-card .val{margin-top:8px;font-size:1.75rem;line-height:1.1}
+.kpi-card .val small{font:400 .8125rem var(--f-body);color:var(--muted);margin-left:4px}
+.kpi-card .k-delta{margin-top:4px;font-size:.8125rem;color:var(--teal)}
+.k-chart{position:relative;height:120px;margin-top:16px}
+.k-grid{position:absolute;inset:0 0 20px 0;display:flex;flex-direction:column;justify-content:space-between}
+.k-grid span{display:block;border-top:1px solid var(--line);font:500 .625rem var(--f-mono);color:var(--muted);line-height:1;padding-top:2px;width:100%}
+.kpi-card .bars{position:absolute;left:32px;right:0;top:0;bottom:20px;height:auto;margin:0;display:flex;align-items:flex-end;gap:8px}
+.kpi-card .bars i{position:relative;flex:1}
+.kpi-card .bars b{display:none}
+.kpi-card .bars i.now b{display:block;position:absolute;left:50%;top:-18px;transform:translateX(-50%);font:500 .6875rem var(--f-mono);color:var(--fg)}
+.k-x{position:absolute;left:32px;right:0;bottom:0;display:flex;gap:8px}
+.k-x span{flex:1;text-align:center;font:500 .625rem var(--f-mono);color:var(--muted)}
+.k-x span.now{color:var(--fg)}
+
+/* ---------- Retouches discrètes ---------- */
+/* lueur dorée plus légère sous les boutons */
+.btn-gold,html[data-theme="clair"] .btn-gold{box-shadow:0 6px 18px -10px rgba(253,186,8,.45)}
+/* au survol, rien ne saute : seule la bordure (et l'ombre en clair) change */
+.btn:hover,a.card:hover,a.dom:hover{transform:none}
+.btn:active{transform:scale(.98)}
+@media (prefers-reduced-motion:reduce){.btn:active{transform:none}}
+
+/* ---------- Dégradés : seulement là où ils comptent (le haut de l'accueil) ---------- */
+.biz{background:var(--ink-2)}
+.dom.flag{background:var(--ink-3)}
+.banner{background:var(--ink-2)}
+.page-hero{background:var(--ink)}
+.video,.video.big{background:#0d1d40}
+.pbar b{background:var(--teal)}
+.kpi-card .bars i{background:var(--teal);opacity:.85}
+.kpi-card .bars i:last-child{background:var(--gold);opacity:1}
+/* vignettes : une couleur unie par domaine, sans dégradé (en attendant les vraies images) */
+.th-pbi{background:#0c2257}.th-xl{background:#0a3a2a}.th-mp{background:#2a1650}.th-ia{background:#0e2c52}
+.th-mk{background:#46142f}.th-gr{background:#4d260a}.th-co{background:#123836}
+
+/* ---------- Mode clair : un blanc qui a du relief, pas un blanc plat ---------- */
+html[data-theme="clair"]{--ink:#f5f7fb;--ink-2:#ebeff7;--line:#dde3ee}
+html[data-theme="clair"] body{background:var(--ink)}
+html[data-theme="clair"] header.top{background:rgba(255,255,255,.92);box-shadow:0 1px 0 var(--line)}
+/* le haut de l'accueil garde son léger dégradé, sur fond blanc */
+html[data-theme="clair"] .hero{background:radial-gradient(700px 420px at 85% 10%,rgba(36,86,214,.10),transparent 70%),radial-gradient(500px 300px at 10% 90%,rgba(10,143,133,.07),transparent 70%),#fff;border-bottom:1px solid var(--line)}
+/* cartes blanches posées sur un fond gris-bleu très clair, avec une ombre douce */
+html[data-theme="clair"] :is(.card,.dom,.service,.biz-card,.learn,.who li,.trainer,.m-incl,.cinfo div,.form,.faq details,.curriculum details,.certbox,.res,.buy-card){background:#fff;border-color:var(--line);box-shadow:0 1px 2px rgba(11,22,51,.04),0 6px 20px -12px rgba(11,22,51,.12)}
+html[data-theme="clair"] :is(a.card,a.dom):hover{border-color:#b9c8e8;box-shadow:0 1px 2px rgba(11,22,51,.05),0 14px 32px -16px rgba(11,22,51,.22)}
+html[data-theme="clair"] .dom.flag{background:#fff;border-color:#c9d6ee;box-shadow:inset 0 3px 0 var(--teal),0 1px 2px rgba(11,22,51,.04),0 10px 28px -14px rgba(11,22,51,.16)}
+html[data-theme="clair"] .biz{background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(11,22,51,.04),0 10px 30px -16px rgba(11,22,51,.14)}
+html[data-theme="clair"] .biz .service{background:var(--ink)}
+html[data-theme="clair"] .proof{background:#fff}
+html[data-theme="clair"] .band{background:var(--ink-2)}
+html[data-theme="clair"] .banner{background:#fff;border-bottom:1px solid var(--line)}
+html[data-theme="clair"] .page-hero{background:#fff;border-bottom:1px solid var(--line)}
+html[data-theme="clair"] .kpi-card{background:#fff;border-color:var(--line);box-shadow:0 2px 4px rgba(11,22,51,.04),0 20px 44px -22px rgba(11,22,51,.30)}
+html[data-theme="clair"] .btn-ghost{background:#fff}
+html[data-theme="clair"] .btn-gold{box-shadow:0 6px 16px -10px rgba(200,140,0,.5)}
+/* couleurs des domaines assombries pour rester lisibles sur blanc */
+html[data-theme="clair"] .dom .dic{color:color-mix(in srgb,var(--dc,#21d4c4) 55%,#0b1633);background:color-mix(in srgb,var(--dc,#21d4c4) 14%,#fff)}
+html[data-theme="clair"] .dom .go{color:color-mix(in srgb,var(--dc,#21d4c4) 45%,#0b1633)}

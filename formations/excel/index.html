@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>Formation Data Analyst Excel et Power Pivot : de vos données brutes au tableau de bord · OmniViora Technologies</title>
+		<meta name="description" content="Devenez data analyst avec Excel : nettoyez vos données, maîtrisez les formules clés, les tableaux croisés dynamiques et les tableaux de bord, puis passez à Power Query, Power Pivot et DAX.">
+	<meta property="og:title" content="Formation Data Analyst Excel et Power Pivot : de vos données brutes au tableau de bord">
+	<meta property="og:description" content="Devenez data analyst avec Excel : nettoyez vos données, maîtrisez les formules clés, les tableaux croisés dynamiques et les tableaux de bord, puis passez à Power Query, Power Pivot et DAX.">
+	<meta property="og:image" content="https://azobstespoir-star.github.io/omniviora-medias/formations/assets/og-excel.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">		<meta property="og:url" content="https://azobstespoir-star.github.io/omniviora-medias/formations/excel/">
+	<meta property="og:type" content="product">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="icon" href="../assets/favicon.ico" sizes="any">
+	<link rel="icon" type="image/png" href="../assets/images/omniviora/icone-48.png">
+	<link rel="apple-touch-icon" href="../assets/images/omniviora/icone-180.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+	<link rel="stylesheet" id="css-sombre" href="../assets/css/omniviora.css">
+	<link rel="stylesheet" id="css-clair" href="../assets/css/omniviora-clair.css" disabled>
+	<script>
+		(function () {
+			var t = "sombre";
+			try { t = localStorage.getItem("omni-theme") || t; } catch (e) {}
+			window.omniTheme = function (n) {
+				document.documentElement.setAttribute("data-theme", n);
+				document.getElementById("css-sombre").disabled = n !== "sombre";
+				document.getElementById("css-clair").disabled = n !== "clair";
+				document.querySelectorAll(".theme-toggle").forEach(function (b) {
+					b.setAttribute("aria-label", n === "clair" ? "Passer en bleu nuit" : "Passer en version claire");
+					b.setAttribute("title", n === "clair" ? "Bleu nuit" : "Version claire");
+				});
+			};
+			window.omniTheme(t);
+		})();
+	</script>
+	<link rel="stylesheet" href="../assets/css/omniviora-extra.css">
+		<link rel="stylesheet" href="../assets/css/omniviora-unslop.css">
+	</head>
+<body class="">
+	<header class="top">
+		<div class="wrap nav">
+			<a class="logo" href="../" aria-label="OmniViora Technologies, accueil"><img class="only-sombre" src="../assets/images/omniviora/logo-sombre.png" alt="OmniViora Technologies"><img class="only-clair" src="../assets/images/omniviora/logo-clair.png" alt="OmniViora Technologies">
+</a>
+			<ul>
+				<li><a href="../" >Accueil</a></li>
+				<li><a href="../" aria-current="page">Formations</a></li>
+				<li><a href="../#entreprises">Entreprises</a></li>
+				<li><a href="https://wa.me/237699002909" >Contact</a></li>
+			</ul>
+			<button class="theme-toggle desk" type="button" onclick="omniBasculer()" aria-label="Changer de thème"><span class="tt-ic" aria-hidden="true"></span></button>
+							<a class="btn btn-ghost desk" href="https://portal.chariow.com" >Se connecter</a>
+						<a class="btn btn-gold desk" href="../">Voir les formations</a>
+			<button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+		</div>
+		<div class="wrap drawer" id="drawer">
+			<a href="../">Accueil</a>
+			<a href="../">Formations</a>
+			<a href="../#entreprises">Entreprises</a>
+			<a href="https://wa.me/237699002909">Contact</a>
+			<a href="https://portal.chariow.com">Se connecter</a>
+									<button class="theme-toggle drawer-theme" type="button" onclick="omniBasculer()"><span class="tt-ic" aria-hidden="true"></span><span class="tt-txt"></span></button>
+			<a class="btn btn-gold" href="../">Voir les formations</a>
+		</div>
+	</header>
+
+		
+
+<main>
+	<div class="banner">
+		<div class="wrap">
+			<div class="b-copy">
+				<nav class="crumbs" aria-label="Fil d'Ariane"><a href="../">Formations</a><span>›</span><a href="../">Microsoft Excel</a></nav>
+				<div class="mobile-video">	<button class="video" type="button" data-intro="https://player.vimeo.com/video/1257456546" data-titre="Formation Data Analyst Excel et Power Pivot : de vos données brutes au tableau de bord" aria-label="Lire l'aperçu de la formation">
+		<img class="cover" src="../assets/uploads/formations/couverture-excel.jpg" alt="" onerror="this.onerror=null;this.src='../assets/images/omniviora/photo-power-bi.jpg'">		<span class="vt">Microsoft Excel<small>Aperçu</small></span><span class="play"></span><span class="vlabel">Aperçu de la formation</span>
+	</button>
+</div>				<h1>Formation Data Analyst Excel et Power Pivot : de vos données brutes au tableau de bord</h1>
+				<p class="sub">Devenez data analyst avec Excel : nettoyez vos données, maîtrisez les formules clés, les tableaux croisés dynamiques et les tableaux de bord, puis passez à Power Query, Power Pivot et DAX.</p>				<div class="facts">
+					<span class="best">Nouveau</span>									</div>
+				<div class="meta-line"><span>Créé par OmniViora Technologies</span><span>Français</span><span>TOUS NIVEAUX</span><span>Accès à vie</span></div>
+							</div>
+			<div class="spacer" aria-hidden="true"></div>
+		</div>
+	</div>
+
+	<div class="course-body">
+		<div class="wrap">
+			<div class="col">
+				<section class="m-incl">
+					<div class="incl"><h3>Ce cours comprend</h3><ul><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 4.5v15a.5.5 0 0 0 .76.43l12.5-7.5a.5.5 0 0 0 0-.86L6.76 4.07A.5.5 0 0 0 6 4.5z"/></svg>
+</span>88 leçons vidéo à la demande</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+</span>Ateliers pratiques et projets portfolio</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 13H8"/><path d="M16 17H8"/><path d="M16 13h-2"/></svg>
+</span>Des résumés PDF à télécharger</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="10" height="14" x="3" y="8" rx="2"/><path d="M5 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2.4"/><path d="M8 18h.01"/></svg>
+</span>Accès sur mobile et ordinateur</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8"/></svg>
+</span>Accès à vie</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
+</span>Certificat de fin de formation</li></ul></div>
+				</section>
+
+								<section class="learn">
+					<h2>Ce que vous allez apprendre</h2>
+					<ul><li>Prendre Excel en main et travailler vite (raccourcis, formats, références $)</li><li>Nettoyer et organiser des données brutes (doublons, fonctions texte, tri, filtres)</li><li>Maîtriser les formules clés : SI, SI.CONDITIONS, SOMME.SI.ENS, RECHERCHEV, INDEX/EQUIV, RECHERCHEX</li><li>Synthétiser des milliers de lignes avec les tableaux croisés dynamiques</li><li>Concevoir un tableau de bord Excel interactif et présentable</li><li>Préparer et combiner vos données avec Power Query</li><li>Construire un modèle de données avec Power Pivot (relations, table de dates)</li><li>Créer des mesures DAX : CALCULATE, TOTALYTD, comparaison N / N-1</li></ul>
+				</section>
+				
+								<section>
+					<h2>Outils et thèmes abordés</h2>
+					<div class="chips-s"><span>Excel</span><span>Nettoyage des données</span><span>Formules</span><span>RECHERCHEX</span><span>Tableaux croisés dynamiques</span><span>Tableaux de bord</span><span>Power Query</span><span>Power Pivot</span><span>DAX</span><span>Data Analyst</span></div>
+				</section>
+				
+				<section>
+					<h2>Contenu du cours</h2>
+					<div class="cur-head"><span>13 sections · 88 leçons</span><button type="button" id="toggleAll">Tout développer</button></div>
+					<div class="curriculum" id="curriculum">
+																				<details open>
+								<summary><span class="t">Bien démarrer avec Excel</span><span class="n">8 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Aborder la formation
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Qu’est-ce que l’analyse de données et pourquoi Excel
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Prise en main : interface, ruban, classeurs, feuilles et raccourcis essentiels
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Sélection rapide, saisie simultanée, concaténation
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Formats de nombres, de dates et formats personnalisés
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Liste personnalisée et validation des données
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Références relatives, absolues et mixtes ($)
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Lier et consolider plusieurs feuilles
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Organiser et nettoyer ses données</span><span class="n">8 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Supprimer les doublons, Convertir (texte en colonnes), Remplissage instantané
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Fonctions texte : GAUCHE, DROITE, STXT, NBCAR, SUPPRESPACE, NOMPROPRE, JOINDRE.TEXTE
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Figer les volets
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Trier les données
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Filtrer les données
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Le mode plan automatique
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Le mode plan manuel
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>La fonction SOUS.TOTAL
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Formules et fonctions essentielles</span><span class="n">9 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>SOMME, NB, MOYENNE, MIN et MAX
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>PETITE.VALEUR, GRANDE.VALEUR, RANG et MODE
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>La fonction SI
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>ET, OU et SI imbriqués
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>SI.CONDITIONS et SI.MULTIPLE
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>NB.SI et SOMME.SI
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>NB.SI.ENS et SOMME.SI.ENS
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Fonctions de date
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>SIERREUR : gérer les erreurs proprement
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Rechercher et croiser des données</span><span class="n">5 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>RECHERCHEV (valeur exacte et valeur approchée)
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>INDEX et EQUIV
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Contourner la limite de RECHERCHEV
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>RECHERCHEX : la recherche moderne
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Formules dynamiques : FILTRE, TRIER, UNIQUE
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Mises en forme conditionnelles</span><span class="n">3 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Règles de surbrillance et valeurs de plage
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Barres de données, nuances de couleurs et jeux d’icônes
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Mise en forme conditionnelle avec formule (ligne entière, échéances)
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Tableaux croisés dynamiques</span><span class="n">8 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Notions de mode tableau (Tableaux structurés) et introduction au TCD
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Dispositions des TCD
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>TCD sur les dates et groupage
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Filtres dans les TCD
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Mises à jour des TCD
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Segments et chronologie
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Calculs dans le TCD : % du total, « Afficher les valeurs », champs calculés
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Les graphiques croisés dynamiques
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Concevoir un tableau de bord Excel</span><span class="n">11 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Notion de présentation des tableaux de bord
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Les indicateurs
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Les différents types de graphiques (1)
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Les différents types de graphiques (2)
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Disposition des graphiques dans le tableau de bord
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Insertion des éléments dans le tableau de bord
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Insertion et connexion des segments et chronologie
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Conception d’une carte interactive
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Les graphiques en anneaux
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Finaliser : protéger, imprimer, exporter en PDF et partager
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Projet Excel : un tableau de bord commercial de A à Z
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Découvrir Power Pivot</span><span class="n">2 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Découverte de Power Pivot et différence avec Excel
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Activation de Power Pivot et interface
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Importer les données</span><span class="n">4 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Copier et coller les données dans Power Pivot
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Connecter les données à partir d’Excel
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Connecter les données à partir d’autres sources
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Connecter les données à partir de Power Query
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Préparer les données avec Power Query</span><span class="n">8 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Accéder à Power Query et importer les données
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Formater les données
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Choisir les colonnes
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Nettoyer les données
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Transformer les données
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Combiner les données : ajouter des requêtes (empiler plusieurs années)
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Fusionner des requêtes (l’équivalent de RECHERCHEV en Power Query)
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Dépivoter des colonnes et colonnes conditionnelles
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Modéliser les données</span><span class="n">5 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Clé primaire, clé étrangère et schéma en étoile
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Relations entre les tables
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Création d’une hiérarchie
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Création de la table de dates
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Lier la table de dates au modèle
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Les mesures DAX</span><span class="n">11 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Présentation et formalisme du DAX : colonnes calculées et mesures
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Les agrégateurs (SUM, MIN, MAX, COUNT, AVERAGE)
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>SUMX et les itérateurs
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>La fonction RELATED
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>La fonction CALCULATE
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>CALCULATE, ALL et DIVIDE
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Comprendre le contexte de ligne et le contexte de filtre, la fonction FILTER
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>DISTINCTCOUNT, IF et SWITCH
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Cumul annuel avec TOTALYTD
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Comparer N et N-1 : SAMEPERIODLASTYEAR, DATEADD, % d’évolution
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>La fonction TOPN
+																					</li>
+																	</ul>
+							</details>
+																				<details>
+								<summary><span class="t">Tableau de bord avec Power Pivot</span><span class="n">6 leçons</span></summary>
+								<ul class="lessons-s">
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Les indicateurs avec Power Pivot
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Les indicateurs clés de performance (KPI)
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Concevoir des TCD à partir du modèle de données
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Graphiques croisés dynamiques : histogrammes et courbes
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Projet Power Pivot de A à Z
+																					</li>
+																			<li>
+																							<span class="li-ic"><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</span>Conclusion : la suite logique, passer à Power BI
+																					</li>
+																	</ul>
+							</details>
+											</div>
+				</section>
+
+								<section class="prose">
+					<h2>Prérequis</h2>
+					<ul><li>Savoir utiliser un ordinateur</li><li>Excel 2016 ou plus récent (Excel 2021 ou Microsoft 365 conseillé pour RECHERCHEX et FILTRE)</li></ul>
+				</section>
+				
+								<section class="prose prose-html">
+					<h2>Description</h2>
+					<p>Vous utilisez Excel tous les jours mais vous perdez du temps sur vos tableaux ? Vous voulez transformer vos données en analyses claires et en tableaux de bord qui impressionnent ? Cette formation est faite pour vous.</p><p>&nbsp;</p><p><strong>Pourquoi cette formation ?</strong></p><p>Excel reste <strong>l'outil d'analyse le plus utilisé en entreprise</strong>. Bien maîtrisé, avec Power Query et Power Pivot, il devient un vrai outil de data analyst : nettoyage des données, modèle de données, mesures DAX et tableaux de bord.</p><p><strong>Cette formation vous accompagne de A à Z</strong>, avec une approche progressive, concrète et orientée métier, sur des exemples réels (ventes, villes, objectifs, montants en FCFA).</p><p>&nbsp;</p><p><strong>Ce que vous trouverez dans ce cours</strong></p><p><strong>Des leçons vidéo courtes</strong>, une notion à la fois</p><p><strong>Des fichiers d'exercices</strong> à télécharger pour pratiquer chaque leçon</p><p><strong>Un projet complet</strong> : un tableau de bord commercial de A à Z</p><p>Un formateur disponible pour répondre à vos questions</p><p>&nbsp;</p><p><strong>Et après ?</strong></p><p>La formation se termine par la passerelle naturelle vers Power BI, pour aller encore plus loin dans l'analyse de données.</p><p>&nbsp;</p><p><strong>Rejoignez la formation dès aujourd'hui !</strong></p><p>Commencez maintenant et progressez à votre rythme.</p>
+				</section>
+				
+								<section>
+					<h2>À qui s'adresse ce cours ?</h2>
+					<ul class="who"><li>Débutants qui veulent maîtriser Excel pour l&#039;analyse de données</li><li>Professionnels (comptables, gestionnaires, commerciaux, RH) qui passent des heures sur leurs tableaux</li><li>Étudiants et jeunes diplômés qui veulent booster leur employabilité</li><li>Futurs data analysts qui veulent préparer le passage à Power BI</li></ul>
+				</section>
+				
+				<div class="guarantee"><div class="seal">100 %<br>remboursé</div><div><strong>Satisfait ou remboursé</strong><p>Si la formation ne vous convient pas, vous êtes remboursé, sans condition.</p></div></div>
+
+				<section>
+					<h2>Votre formateur</h2>
+					<div class="trainer"><span class="tlogo"><img class="only-sombre" src="../assets/images/omniviora/logo-sombre.png" alt="OmniViora Technologies"><img class="only-clair" src="../assets/images/omniviora/logo-clair.png" alt="OmniViora Technologies">
+</span><div><strong>OmniViora Technologies</strong><p>Institut d'innovation numérique basé à Douala : formations data, IA, marketing digital et plus.</p></div></div>
+				</section>
+			</div>
+
+			<aside class="side" aria-label="Achat de la formation">
+				<div class="buy-card">
+						<button class="video" type="button" data-intro="https://player.vimeo.com/video/1257456546" data-titre="Formation Data Analyst Excel et Power Pivot : de vos données brutes au tableau de bord" aria-label="Lire l'aperçu de la formation">
+		<img class="cover" src="../assets/uploads/formations/couverture-excel.jpg" alt="" onerror="this.onerror=null;this.src='../assets/images/omniviora/photo-power-bi.jpg'">		<span class="vt">Microsoft Excel<small>Aperçu</small></span><span class="play"></span><span class="vlabel">Aperçu de la formation</span>
+	</button>
+					<div class="buy-body">
+						<div class="priceline"><b>9 900 FCFA</b><s>25 000 FCFA</s><span class="off">-60 %</span></div>
+						<p class="urg">Offre de lancement, nouvelle session ouverte</p>						<a class="btn btn-gold" href="https://datanalysiservice.mychariow.shop/formation-excel-data-analyst/checkout" target="_blank" rel="noopener noreferrer">Commander maintenant</a>
+						<p class="guar">Satisfait ou remboursé, sans condition</p>
+						<div class="pay-row"><small>Payez par Mobile Money ou carte</small><div class="o-pay o-pay-card" aria-label="Moyens de paiement acceptés"><span class="pm" style="--c:#ffcc00;--t:#0b1633" title="MTN Mobile Money">MTN</span><span class="pm" style="--c:#ff7900" title="Orange Money">OM</span><span class="pm" style="--c:#1aa6d6" title="Wave">W</span><span class="pm" style="--c:#0066b3" title="Moov Money">M</span><span class="pm" style="--c:#e40000" title="Airtel Money">A</span><span class="pm pm-card" title="Carte Visa ou Mastercard">VISA · MC</span></div></div>
+						<div class="incl"><h3>Ce cours comprend</h3><ul><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 4.5v15a.5.5 0 0 0 .76.43l12.5-7.5a.5.5 0 0 0 0-.86L6.76 4.07A.5.5 0 0 0 6 4.5z"/></svg>
+</span>88 leçons vidéo à la demande</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+</span>Ateliers pratiques et projets portfolio</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 13H8"/><path d="M16 17H8"/><path d="M16 13h-2"/></svg>
+</span>Des résumés PDF à télécharger</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="10" height="14" x="3" y="8" rx="2"/><path d="M5 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2.4"/><path d="M8 18h.01"/></svg>
+</span>Accès sur mobile et ordinateur</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 16c5 0 7-8 12-8a4 4 0 0 1 0 8c-5 0-7-8-12-8a4 4 0 1 0 0 8"/></svg>
+</span>Accès à vie</li><li><span><svg class="i-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
+</span>Certificat de fin de formation</li></ul></div>
+					</div>
+				</div>
+			</aside>
+		</div>
+	</div>
+
+	<div class="obar">
+		<div class="wrap">
+			<div class="o-title"><strong>Formation Data Analyst Excel et Power Pivot : de vos données brutes au tableau de bord</strong><span>Nouvelle formation</span></div>
+			<div class="o-price"><b>9 900 FCFA</b><s>25 000 FCFA</s></div>
+			<a class="btn btn-gold" href="https://datanalysiservice.mychariow.shop/formation-excel-data-analyst/checkout" target="_blank" rel="noopener noreferrer">Commander</a>
+		</div>
+	</div>
+</main>
+
+<div class="modal" id="m-video" hidden role="dialog" aria-modal="true" aria-labelledby="apercu-titre">
+	<div class="mbox">
+		<button class="mclose" type="button" data-close aria-label="Fermer">✕</button>
+		<div class="ap-head"><small>Aperçu de la formation</small><strong id="apercu-titre"></strong></div>
+		<div class="vplayer">
+			<div id="apercu-lecteur"></div>
+			<div class="ap-fin" id="apercu-fin">
+				<h3>Fin de l'aperçu gratuit</h3>
+				<p>Commandez la formation pour voir la suite et accéder à toutes les leçons.</p>
+				<a class="btn btn-gold" href="https://datanalysiservice.mychariow.shop/formation-excel-data-analyst/checkout" target="_blank" rel="noopener noreferrer">Commander · 9 900 FCFA</a>
+			</div>
+		</div>
+	</div>
+</div>
+
+	<footer>
+		<div class="wrap">
+			<div class="fgrid">
+				<div>
+					<span class="flogo"><img class="only-sombre" src="../assets/images/omniviora/logo-sombre.png" alt="OmniViora Technologies"><img class="only-clair" src="../assets/images/omniviora/logo-clair.png" alt="OmniViora Technologies">
+</span>
+					<p>Institut d'innovation numérique : formations et services en data, IA, marketing digital, infographie, comptabilité et plus.</p>
+				</div>
+				<div>
+					<h4>Domaines</h4>
+					<a href="../">Data et Power BI</a>
+					<a href="../">Bureautique Microsoft</a>
+					<a href="../">IA et automatisation</a>
+					<a href="../">Marketing digital</a>
+					<a href="../">Infographie</a>
+					<a href="../">Comptabilité</a>
+				</div>
+				<div>
+					<h4>Navigation</h4>
+					<a href="../">Accueil</a>
+					<a href="../">Catalogue</a>
+					<a href="../#entreprises">Entreprises</a>
+					<a href="https://wa.me/237699002909">Contact</a>
+					<a href="https://portal.chariow.com">Se connecter</a>
+				</div>
+				<div>
+					<h4>Contact</h4>
+					<p>Akwa, Douala, Cameroun</p>
+					<p>contact@omnivioratech.com</p>
+					<a href="https://wa.me/237699002909" target="_blank" rel="noopener">+237 699 00 29 09 (WhatsApp)</a>
+					<a href="https://www.facebook.com/458794470639649" target="_blank" rel="noopener">Facebook : OmniViora Technologies</a>
+				</div>
+			</div>
+			<div class="copy"><span>© 2026 OmniViora Technologies. Tous droits réservés.</span><span>Mentions légales · Confidentialité</span></div>
+		</div>
+	</footer>
+
+<a class="wa-float" href="https://wa.me/237699002909?text=Bonjour%20OmniViora%2C%20j%27ai%20une%20question%20sur%20vos%20formations." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp" title="Nous écrire sur WhatsApp">
+	<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3.2 29l6.4-1.7c2 1.1 4.2 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3Zm0 23.5c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.8 1 1-3.7-.3-.4c-1.1-1.7-1.7-3.8-1.7-5.9C5.2 9.9 10 5.2 16 5.2s10.8 4.7 10.8 10.6S21.9 26.5 16 26.5Zm5.9-7.9c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+	<span>WhatsApp</span>
+</a>
+
+<nav class="tabbar" aria-label="Menu principal">
+	<a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>Accueil</a>
+	<a href="../" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Formations</a>
+	<a href="https://wa.me/237699002909"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/></svg>Contact</a>
+	<a href="https://portal.chariow.com"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6"/></svg>Connexion</a>
+</nav>
+
+<script>
+	function omniBasculer() {
+		var n = document.documentElement.getAttribute("data-theme") === "clair" ? "sombre" : "clair";
+		try { localStorage.setItem("omni-theme", n); } catch (e) {}
+		// Changement de thème en fondu doux (fondu enchaîné si le navigateur le permet)
+		var doux = !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+		if (doux && document.startViewTransition) { document.startViewTransition(function () { window.omniTheme(n); }); return; }
+		var h = document.documentElement;
+		if (doux) { h.classList.add("theme-anim"); setTimeout(function () { h.classList.remove("theme-anim"); }, 600); }
+		window.omniTheme(n);
+	}
+	window.omniTheme(document.documentElement.getAttribute("data-theme"));
+	(function () {
+		var burger = document.getElementById('burger'), drawer = document.getElementById('drawer');
+		if (burger && drawer) {
+			burger.addEventListener('click', function () {
+				var o = drawer.classList.toggle('open');
+				burger.setAttribute('aria-expanded', o ? 'true' : 'false');
+			});
+		}
+	})();
+</script>
+<script>
+	(function () {
+		var modal = document.getElementById("m-video"), lecteur = document.getElementById("apercu-lecteur"), fin = document.getElementById("apercu-fin");
+		var nettoyage = null, dernierFocus = null;
+
+		function finAtteinte(pause) { pause(); fin.style.display = "flex"; }
+		function chargerScript(src) {
+			return new Promise(function (ok, ko) {
+				if (document.querySelector('script[src="' + src + '"]')) return ok();
+				var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s);
+			});
+		}
+
+		// moitie = true : la lecture s'arrête à la moitié (leçons d'aperçu)
+		async function ouvrir(url, titre, moitie) {
+			dernierFocus = document.activeElement;
+			document.getElementById("apercu-titre").textContent = titre;
+			fin.style.display = "none"; lecteur.innerHTML = ""; modal.hidden = false;
+			modal.querySelector("[data-close]").focus();
+			url = (url || "").trim().replace(/^"+|"+$/g, "");
+			var vimeo = url.match(/vimeo\.com\/(?:video\/)?(\d+)(?:\/([a-zA-Z0-9]+))?/);
+			var youtube = url.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/)|youtu\.be\/)([\w-]{11})/);
+
+			if (vimeo) {
+				var hash = vimeo[2] || (url.match(/[?&]h=([a-zA-Z0-9]+)/) || [])[1];
+				lecteur.innerHTML = '<iframe src="https://player.vimeo.com/video/' + vimeo[1] + '?autoplay=1' + (hash ? '&h=' + hash : '') + '" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+				if (!moitie) return;
+				await chargerScript("https://player.vimeo.com/api/player.js");
+				var player = new Vimeo.Player(lecteur.querySelector("iframe"));
+				var verifier = function (d) { if (d.percent >= 0.5) finAtteinte(function () { player.pause(); }); };
+				player.on("timeupdate", verifier); player.on("seeked", verifier);
+				nettoyage = function () { player.unload().catch(function () {}); };
+			} else if (youtube) {
+				if (!moitie) {
+					lecteur.innerHTML = '<iframe src="https://www.youtube.com/embed/' + youtube[1] + '?autoplay=1&rel=0" allow="autoplay; fullscreen" allowfullscreen></iframe>';
+					return;
+				}
+				lecteur.innerHTML = '<div id="apercu-yt"></div>';
+				if (!window.YT || !window.YT.Player) {
+					await new Promise(function (ok) { window.onYouTubeIframeAPIReady = ok; chargerScript("https://www.youtube.com/iframe_api"); });
+				}
+				var yt = new YT.Player("apercu-yt", { width: "100%", height: "100%", videoId: youtube[1], playerVars: { autoplay: 1, rel: 0 } });
+				var timer = setInterval(function () {
+					if (!yt.getDuration) return;
+					var d = yt.getDuration();
+					if (d > 0 && yt.getCurrentTime() >= d / 2) finAtteinte(function () { yt.pauseVideo(); });
+				}, 500);
+				nettoyage = function () { clearInterval(timer); try { yt.destroy(); } catch (e) {} };
+			} else if (url) {
+				var video = document.createElement("video");
+				video.src = url; video.controls = true; video.autoplay = true; video.setAttribute("controlsList", "nodownload");
+				if (moitie) {
+					var v2 = function () { if (video.duration && video.currentTime >= video.duration / 2) finAtteinte(function () { video.pause(); }); };
+					video.addEventListener("timeupdate", v2); video.addEventListener("seeked", v2);
+				}
+				lecteur.appendChild(video);
+				nettoyage = function () { video.pause(); video.removeAttribute("src"); video.load(); };
+			}
+		}
+		function fermer() {
+			if (nettoyage) { nettoyage(); nettoyage = null; }
+			lecteur.innerHTML = ""; modal.hidden = true;
+			if (dernierFocus) dernierFocus.focus();
+		}
+
+		document.querySelectorAll(".js-apercu").forEach(function (a) {
+			a.addEventListener("click", function (e) { e.preventDefault(); ouvrir(a.dataset.video, a.dataset.titre, true); });
+		});
+		document.querySelectorAll("[data-intro]").forEach(function (b) {
+			b.addEventListener("click", function () { ouvrir(b.dataset.intro, b.dataset.titre, false); });
+		});
+		modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest("[data-close]")) fermer(); });
+		document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) fermer(); });
+
+		var tog = document.getElementById("toggleAll");
+		if (tog) tog.addEventListener("click", function () {
+			var ds = [].slice.call(document.querySelectorAll("#curriculum details")), ouvrirTout = ds.some(function (d) { return !d.open; });
+			ds.forEach(function (d) { d.open = ouvrirTout; }); tog.textContent = ouvrirTout ? "Tout réduire" : "Tout développer";
+		});
+	})();
+</script>
+</body>
+</html>
