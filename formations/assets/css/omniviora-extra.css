@@ -177,3 +177,7 @@ body:has(.obar) .wa-float{bottom:80px}
 .obar .o-price b{font-size:1.12rem}
 .obar .o-price s{font-size:.75rem}
 .obar .btn{padding:.5rem 1.15rem;font-size:.9rem}
+
+/* Image de couverture de la formation (aperçu vidéo) : pleine largeur */
+.video img.cover{left:0;right:auto;width:100%;height:100%;object-fit:cover;opacity:1;-webkit-mask-image:none;mask-image:none}
+.video.video-static{cursor:default}
