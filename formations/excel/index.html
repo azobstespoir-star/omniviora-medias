@@ -14,7 +14,7 @@
 	<link rel="icon" type="image/png" href="../assets/images/omniviora/icone-48.png">
 	<link rel="apple-touch-icon" href="../assets/images/omniviora/icone-180.png">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@500&display=swap">
 	<link rel="stylesheet" id="css-sombre" href="../assets/css/omniviora.css">
 	<link rel="stylesheet" id="css-clair" href="../assets/css/omniviora-clair.css" disabled>
 	<script>
@@ -35,6 +35,7 @@
 	</script>
 	<link rel="stylesheet" href="../assets/css/omniviora-extra.css">
 		<link rel="stylesheet" href="../assets/css/omniviora-unslop.css">
+	<link rel="stylesheet" href="../assets/css/omniviora-mobile.css">
 	</head>
 <body class="">
 	<header class="top">
@@ -742,6 +743,48 @@
 		document.querySelectorAll("[data-intro]").forEach(function (b) {
 			b.addEventListener("click", function () { ouvrir(b.dataset.intro, b.dataset.titre, false); });
 		});
+
+		// Vidéo d'aperçu en lecture automatique dès l'ouverture de la page.
+		// Les navigateurs n'autorisent la lecture automatique que sans le son :
+		// la vidéo démarre en muet, avec un bouton « Activer le son ».
+		function lectureAuto(b) {
+			var url = (b.dataset.intro || "").trim().replace(/^"+|"+$/g, "");
+			var vimeo = url.match(/vimeo\.com\/(?:video\/)?(\d+)(?:\/([a-zA-Z0-9]+))?/);
+			var youtube = url.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/)|youtu\.be\/)([\w-]{11})/);
+			var cadre = document.createElement("div");
+			cadre.className = "video video-auto";
+			var son = document.createElement("button");
+			son.type = "button"; son.className = "son-btn"; son.innerHTML = "<span aria-hidden=\"true\">🔇</span> Activer le son";
+			var activer = null;
+			if (vimeo) {
+				var hash = vimeo[2] || (url.match(/[?&]h=([a-zA-Z0-9]+)/) || [])[1];
+				cadre.innerHTML = '<iframe src="https://player.vimeo.com/video/' + vimeo[1] + '?autoplay=1&muted=1&playsinline=1&title=0&byline=0&portrait=0' + (hash ? '&h=' + hash : '') + '" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Aperçu de la formation"></iframe>';
+				activer = function () {
+					chargerScript("https://player.vimeo.com/api/player.js").then(function () {
+						var pl = new Vimeo.Player(cadre.querySelector("iframe"));
+						pl.setMuted(false).then(function () { return pl.setVolume(1); }).then(function () { return pl.play(); }).catch(function () {});
+					});
+				};
+			} else if (youtube) {
+				cadre.innerHTML = '<iframe src="https://www.youtube.com/embed/' + youtube[1] + '?autoplay=1&mute=1&playsinline=1&rel=0&enablejsapi=1" allow="autoplay; fullscreen" allowfullscreen title="Aperçu de la formation"></iframe>';
+				activer = function () {
+					var f = cadre.querySelector("iframe").contentWindow;
+					f.postMessage('{"event":"command","func":"unMute","args":""}', "*");
+					f.postMessage('{"event":"command","func":"setVolume","args":[100]}', "*");
+				};
+			} else if (url) {
+				var v = document.createElement("video");
+				v.src = url; v.muted = true; v.autoplay = true; v.playsInline = true; v.controls = true; v.setAttribute("controlsList", "nodownload");
+				cadre.appendChild(v);
+				activer = function () { v.muted = false; v.volume = 1; v.play().catch(function () {}); };
+			} else return;
+			son.addEventListener("click", function () { activer(); son.remove(); });
+			cadre.appendChild(son);
+			b.replaceWith(cadre);
+		}
+		var intros = [].slice.call(document.querySelectorAll("[data-intro]"));
+		var visible = intros.filter(function (b) { return b.offsetParent !== null; })[0];
+		if (visible) lectureAuto(visible);
 		modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest("[data-close]")) fermer(); });
 		document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) fermer(); });
 

@@ -1,0 +1,65 @@
+/* ==========================================================================
+   Affichage téléphone (≤ 640 px) : typographie plus fine et plus compacte.
+   Chargé en dernier, s'applique aux thèmes sombre et clair.
+   ========================================================================== */
+
+/* Lecture automatique de la vidéo d'aperçu (toutes tailles d'écran) */
+.video.video-auto{cursor:default;background:#000;display:block}
+.video.video-auto iframe,.video.video-auto video{background:#000;position:absolute;inset:0;width:100%;height:100%;border:0}
+.son-btn{position:absolute;left:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(6,17,43,.78);color:#fff;font:600 .82rem/1 var(--f-display);cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.son-btn:hover{background:rgba(6,17,43,.92)}
+.side .video.video-auto{border-radius:0}
+
+@media (max-width:640px){
+  :root{--f-body:"DM Sans",ui-sans-serif,system-ui,sans-serif}
+  body{font-size:14.5px;line-height:1.55;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+  h1,h2,h3,h4{letter-spacing:-.01em}
+
+  /* Titres */
+  .hero h1{font-size:1.75rem;line-height:1.15}
+  .page-hero h1{font-size:1.45rem;line-height:1.2}
+  .b-copy h1,.pc-info h1{font-size:1.32rem;line-height:1.25;font-weight:600}
+  .p-body h1{font-size:1.2rem}
+  h2,.section h2,.learn h2,.course-body h2{font-size:1.15rem;line-height:1.25;font-weight:600}
+  h3{font-size:1rem}
+
+  /* Fiche formation */
+  .b-copy{gap:10px}
+  .b-copy .sub{font-size:.9rem;line-height:1.55}
+  .crumbs{font-size:.8rem}
+  .facts{font-size:.8rem;gap:6px 12px}
+  .facts .best{font-size:.72rem;padding:3px 9px}
+  .meta-line{font-size:.78rem;gap:4px 12px}
+  .pl{font-size:.8rem}
+  .learn,.m-incl{padding:16px 16px}
+  .learn li,.incl li{font-size:.86rem;line-height:1.5}
+  .incl h3{font-size:.98rem}
+  #curriculum summary,.curriculum summary{font-size:.9rem}
+  #curriculum li,.curriculum li{font-size:.84rem}
+  .video .vt{font-size:1.1rem}
+  .video .vlabel{font-size:.8rem}
+
+  /* Barre de commande et boutons */
+  .obar .o-price b{font-size:1.1rem}
+  .obar .o-price s{font-size:.72rem}
+  .obar .btn{padding:.6rem 1.1rem;font-size:.9rem}
+  .btn{font-size:.92rem}
+
+  /* Textes courants */
+  p,li{font-size:inherit}
+  .faq summary{font-size:.92rem}
+  .muted,.small,small{font-size:.78rem}
+  .cur-head{font-size:.8rem}
+  .cur-head button{font-size:.82rem}
+  .curriculum summary{padding:12px 14px;font-size:.88rem;font-weight:600}
+  .curriculum summary .n{font:500 .72rem var(--f-body)}
+  .curriculum .lessons-s li{font-size:.83rem;line-height:1.45;padding:8px 14px 8px 30px;gap:10px}
+  .curriculum .lessons-s li a{text-decoration:none;font-weight:500}
+  .curriculum .lessons-s li .tag{font:600 .66rem/1.2 var(--f-body);white-space:nowrap;padding:2px 7px;border:1px solid currentColor;border-radius:999px}
+  .chips-s{gap:6px}
+  .chips-s span{font-size:.78rem;padding:.25rem .7rem}
+  .nav .logo img{height:34px}
+  .tabbar a{font-size:.68rem;font-weight:500}
+  .obar .o-price b{font-size:1.05rem}
+  .obar .btn{padding:.5rem 1rem;font-size:.86rem}
+}
