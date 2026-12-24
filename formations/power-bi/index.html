@@ -912,7 +912,16 @@
 				cadre.appendChild(v);
 				activer = function () { v.muted = false; v.volume = 1; v.play().catch(function () {}); };
 			} else return;
-			son.addEventListener("click", function () { activer(); son.remove(); });
+			// Le son ne peut être activé qu'après un geste du visiteur : le premier
+			// toucher, clic ou touche n'importe où sur la page remet le son.
+			var fait = false, evts = ["pointerdown", "touchend", "keydown"];
+			function sonOn(e) {
+				if (fait) return; fait = true;
+				evts.forEach(function (n) { document.removeEventListener(n, sonOn, true); });
+				activer(); son.remove();
+			}
+			son.addEventListener("click", sonOn);
+			evts.forEach(function (n) { document.addEventListener(n, sonOn, true); });
 			cadre.appendChild(son);
 			b.replaceWith(cadre);
 		}
