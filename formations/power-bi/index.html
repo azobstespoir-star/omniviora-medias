@@ -36,6 +36,23 @@
 	<link rel="stylesheet" href="../assets/css/omniviora-extra.css">
 		<link rel="stylesheet" href="../assets/css/omniviora-unslop.css">
 	<link rel="stylesheet" href="../assets/css/omniviora-mobile.css">
+	<!-- Pixel Meta OmniViora -->
+	<script>
+		!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+		fbq("init", "1059190666726880");
+		fbq("track", "PageView");
+		fbq("track", "ViewContent", { content_name: "Formation Power BI", content_category: "Formation" });
+		document.addEventListener("click", function (e) {
+			var a = e.target.closest && e.target.closest('a[href*="mychariow.shop"][href*="/checkout"]');
+			if (!a) return;
+			/* garde l'identifiant du clic publicitaire jusqu'au paiement */
+			var id = new URLSearchParams(location.search).get("fbclid");
+			if (id && a.href.indexOf("fbclid=") < 0) {
+				var u = new URL(a.href); u.searchParams.set("fbclid", id); a.href = u.toString();
+			}
+			fbq("track", "InitiateCheckout", { content_name: "Formation Power BI", content_category: "Formation" });
+		}, true);
+	</script>
 	</head>
 <body class="">
 	<header class="top">
